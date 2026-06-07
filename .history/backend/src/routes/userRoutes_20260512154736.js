@@ -1,0 +1,9 @@
+import express from "express";
+import { registerUser, getUsers } from "../controllers/userController.js";
+
+const router = express.Router();
+
+router.post("/candidate_details/register", registerUser);
+router.get("/candidate_details/users", getUsers);
+
+export default router;
